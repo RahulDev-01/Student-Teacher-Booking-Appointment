@@ -1,0 +1,231 @@
+/* Main Container */
+.student-dash {
+  font-family: 'Segoe UI', sans-serif;
+  padding: 40px 30px;
+}
+
+/* Title */
+.student-dash h2 {
+  color: #d32f2f;
+  margin-bottom: 30px;
+  font-size: 26px;
+}
+
+/* Loading Text */
+.student-dash p {
+  font-size: 18px;
+  color: #555;
+  font-weight: bold;
+}
+
+/* Table Styling */
+.student-dash table {
+  border-collapse: collapse;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Header */
+.student-dash th {
+  background-color: #fbc02d;
+  color: #000;
+  padding: 14px 20px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+/* Table Data */
+.student-dash td {
+  padding: 12px 20px;
+  font-size: 14px;
+  color: #333;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* Row Hover Effect */
+.student-dash tr:hover {
+  background-color: #fff8e1;
+}
+
+/* Search Box */
+.search-box {
+width: 100%;
+  max-width: 400px;
+  min-width: 200px;
+  padding: 5px 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s, width 0.3s ease;
+  box-sizing: border-box;
+}
+
+.search-box:focus {
+  border-color: #fbc02d;
+  box-shadow: 0 0 4px #fbc02d88;
+}
+
+.trash i {
+  color: #e74c3c;
+  cursor: pointer;
+  font-size: 18px;
+  transition: transform 0.2s;
+}
+
+.trash i:hover {
+  transform: scale(1.2);
+}
+
+.no-students img {
+  width: 250px;
+  margin: 20px auto;
+  display: block;
+}
+
+.no-students {
+  text-align: center;
+  color: #555;
+  font-size: 18px;
+}
+
+.dataload img {
+  width: 50px;
+  margin: 20px auto;
+  display: block;
+}
+
+.dataload {
+  text-align: center;
+  color: #555;
+  font-size: 18px;
+}
+
+.trash{
+    text-align: center;
+}
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.popup-box {
+  background: white;
+  padding: 25px 30px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  max-width: 400px;
+  width: 90%;
+}
+
+.popup-box h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.popup-box p {
+  font-size: 15px;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.popup-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.confirm-btn {
+  background-color: #ff3019;
+  color: white;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+  font-weight: bold;
+}
+
+.cancel-btn {
+  background-color: #eeaf04;
+  color: rgb(0, 0, 0);
+  padding: 5px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+  font-weight: bold;
+}
+
+.confirm-btn:hover {
+  background-color: #c0392b;
+}
+
+.cancel-btn:hover {
+  background-color: #ce8f06;
+}
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* Table must be full width but scrollable only when necessary */
+.table-responsive table {
+  width: 100%;
+  min-width: 800px; /* triggers scroll on smaller screens */
+  border-collapse: collapse;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+/* Fix for mobile view */
+@media (max-width: 768px) {
+  .student-dash {
+    overflow-x: hidden;
+    position: fixed;
+    width: 100%;
+    padding: 0%;
+  }
+
+  .table-responsive {
+    overflow-x: hidden;
+    width: 100%;
+    position: fixed;
+    padding: 10px;
+  }
+
+  .table-scroll{
+    overflow: scroll;
+  }
+
+  .student-dash h2,
+  .student-dash input{
+    margin: 20px;
+  }
+
+.search-box {
+   padding: 5px;
+    font-size: 14px;
+    max-width: 60%;
+}
+
+}
+
+.tech::before{
+  content: '👩‍🏫';
+}

@@ -1,0 +1,219 @@
+.container { width: 100% !important; }
+.Logo { width: 30px; }
+
+/* General Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 64px;
+  background-color: var(--color-surface);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  z-index: 1000;
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.logo {
+  height: 40px;
+  margin-right: 10px;
+}
+
+.brand { font-size: 1.5rem; font-weight: 700; color: var(--color-text); }
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+}
+
+/* Centered nav links */
+.nav-center {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.nav-center li a {
+  color: var(--color-muted);
+  text-decoration: none;
+  font-size: 16px;
+  padding: 6px 12px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  transition: color .2s ease, background-color .2s ease, border-color .2s ease;
+}
+
+.nav-center li a:hover {
+  color: var(--color-primary);
+  background-color: rgba(79, 70, 229, 0.08);
+  border-color: rgba(79, 70, 229, 0.15);
+}
+
+/* Settings dropdown */
+.settings-dropdown {
+  position: relative;
+}
+
+.settings-btn {
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  font-size: 16px;
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+  transition: background-color .2s ease, color .2s ease, border-color .2s ease, box-shadow .2s ease;
+}
+.settings-btn:hover {
+  background-color: rgba(79, 70, 229, 0.08);
+  border-color: rgba(79, 70, 229, 0.25);
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 40px;
+  background-color: var(--color-surface);
+  min-width: 180px;
+  box-shadow: var(--shadow-md);
+  z-index: 1000;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.dropdown-content a {
+  color: var(--color-text);
+  padding: 10px 14px;
+  display: block;
+  text-decoration: none;
+}
+.dropdown-content a:hover {
+  background-color: rgba(15, 23, 42, 0.04);
+}
+
+.settings-dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Menu Button (for mobile) */
+.menu-btn { display: none; font-size: 24px; background: none; border: none; color: var(--color-text); cursor: pointer; }
+
+/* Right controls container */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* (removed duplicate .nav-center rule) */
+
+/* Mobile Sidebar */
+.side-menu {
+  position: fixed;
+  right: -280px;
+  width: 280px;
+  height: 100vh;
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  padding: 64px 20px 20px;
+  transition: right 0.3s ease;
+  z-index: 999;
+  border-left: 1px solid var(--color-border);
+  box-shadow: var(--shadow-md);
+}
+
+.side-menu.open {
+  right: 0;
+}
+
+.side-menu li {
+  margin: 20px 0;
+}
+
+.side-menu a {
+  color: var(--color-text);
+  text-decoration: none;
+  font-size: 16px;
+  display: block;
+  padding: 6px 8px;
+  border-radius: var(--radius-sm);
+}
+.side-menu a:hover {
+  background-color: rgba(79, 70, 229, 0.08);
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 24px;
+  background: none;
+  border: none;
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+/* Active state */
+.nav-center li a.active {
+  background-color: rgba(79, 70, 229, 0.12);
+  color: var(--color-primary);
+  border-color: rgba(79, 70, 229, 0.25);
+}
+
+.nav-center li a.active:hover {
+  background-color: rgba(79, 70, 229, 0.16);
+}
+
+.side-menu li a.active {
+  background-color: rgba(79, 70, 229, 0.12);
+  color: var(--color-primary);
+  width: 100%;
+  padding: 6px 10px;
+}
+
+.logout {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  font-weight: 600;
+  width: 100%;
+  border-radius: var(--radius-sm);
+  padding: 6px 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-center {
+    display: none;
+  }
+
+  .settings-dropdown {
+    display: none;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+}
+
+.logout-btn {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  padding: 6px 10px;
+}
+.logout-btn:hover {
+  background-color: rgba(239, 68, 68, 0.12);
+  color: #b91c1c;
+  border-color: rgba(239, 68, 68, 0.35);
+  box-shadow: var(--shadow-sm);
+}
